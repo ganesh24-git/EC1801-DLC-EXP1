@@ -117,6 +117,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1600" height="900" alt="DLCD EXPT-1" src="https://github.com/user-attachments/assets/a66cfbb7-1e67-4407-8b86-2144ea2a8a00" />
 
 
 
